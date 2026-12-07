@@ -251,9 +251,9 @@ repository-level license checksum.
 - `poly1305 0.9.1` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/universal-hashes
 - `proc-macro2 1.0.107` — `MIT OR Apache-2.0` — https://github.com/dtolnay/proc-macro2
 - `prost 0.13.5` — `Apache-2.0` — https://github.com/tokio-rs/prost
-- `prost 0.14.4` — `Apache-2.0` — https://github.com/tokio-rs/prost
+- `prost 0.14.6` — `Apache-2.0` — https://github.com/tokio-rs/prost
 - `prost-derive 0.13.5` — `Apache-2.0` — https://github.com/tokio-rs/prost
-- `prost-derive 0.14.4` — `Apache-2.0` — https://github.com/tokio-rs/prost
+- `prost-derive 0.14.6` — `Apache-2.0` — https://github.com/tokio-rs/prost
 - `quote 1.0.47` — `MIT OR Apache-2.0` — https://github.com/dtolnay/quote
 - `rand_core 0.10.1` — `MIT OR Apache-2.0` — https://github.com/rust-random/rand_core
 - `rayon 1.12.0` — `MIT OR Apache-2.0` — https://github.com/rayon-rs/rayon
@@ -618,9 +618,9 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 Used by:
 
 - `prost-derive 0.13.5`
-- `prost-derive 0.14.4`
+- `prost-derive 0.14.6`
 - `prost 0.13.5`
-- `prost 0.14.4`
+- `prost 0.14.6`
 - `ring 0.17.14`
 
 ```text
