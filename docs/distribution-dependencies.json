@@ -287,7 +287,7 @@
         "name" : "toml",
         "optional" : false,
         "requirement" : "^1.1",
-        "resolvedVersion" : "1.1.4+spec-1.1.0",
+        "resolvedVersion" : "1.2.3+spec-1.1.0",
         "source" : "registry+https://github.com/rust-lang/crates.io-index",
         "usesDefaultFeatures" : true
       },
