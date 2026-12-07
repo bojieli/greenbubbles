@@ -321,10 +321,10 @@ repository-level license checksum.
 - `zeroize_derive 1.5.0` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/utils
 - `zmij 1.0.23` — `MIT` — https://github.com/dtolnay/zmij
 - `zstd 0.13.5` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
-- `zstd 0.14.4` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
+- `zstd 0.14.5` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
 - `zstd-safe 7.4.1` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
-- `zstd-safe 8.3.0` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
-- `zstd-sys 2.1.3+zstd.1.5.7` — `BSD-3-Clause AND BSD-2-Clause` — https://github.com/gyscos/zstd-rs
+- `zstd-safe 8.4.0` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
+- `zstd-sys 2.2.0+zstd.1.6.0` — `BSD-3-Clause AND BSD-2-Clause` — https://github.com/gyscos/zstd-rs
 
 ## Rust license texts
 
@@ -832,7 +832,7 @@ limitations under the License.
 
 Used by:
 
-- `zstd-sys 2.1.3+zstd.1.5.7`
+- `zstd-sys 2.2.0+zstd.1.6.0`
 
 ```text
 The decoders for legacy formats, in zstd/lib/legacy/, include code under the
@@ -872,10 +872,10 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 Used by:
 
 - `zstd-safe 7.4.1`
-- `zstd-safe 8.3.0`
-- `zstd-sys 2.1.3+zstd.1.5.7`
+- `zstd-safe 8.4.0`
+- `zstd-sys 2.2.0+zstd.1.6.0`
 - `zstd 0.13.5`
-- `zstd 0.14.4`
+- `zstd 0.14.5`
 
 ```text
 BSD 3-Clause License
@@ -913,7 +913,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Used by:
 
-- `zstd-sys 2.1.3+zstd.1.5.7`
+- `zstd-sys 2.2.0+zstd.1.6.0`
 
 ```text
 BSD License
@@ -1070,7 +1070,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Used by:
 
-- `zstd-sys 2.1.3+zstd.1.5.7`
+- `zstd-sys 2.2.0+zstd.1.6.0`
 
 ```text
 The auto-generated bindings are under the 3-clause BSD license:
