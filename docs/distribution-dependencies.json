@@ -96,15 +96,14 @@
       },
       {
         "features" : [
-          "std",
           "zeroize"
         ],
         "kind" : "normal",
         "licenseMetadata" : "BSD-3-Clause",
         "name" : "ed25519-dalek",
         "optional" : false,
-        "requirement" : "^2",
-        "resolvedVersion" : "2.2.0",
+        "requirement" : "^3",
+        "resolvedVersion" : "3.0.0",
         "source" : "registry+https://github.com/rust-lang/crates.io-index",
         "usesDefaultFeatures" : false
       },
@@ -236,7 +235,7 @@
         "name" : "serde_json",
         "optional" : false,
         "requirement" : "^1",
-        "resolvedVersion" : "1.0.154",
+        "resolvedVersion" : "1.0.157",
         "source" : "registry+https://github.com/rust-lang/crates.io-index",
         "usesDefaultFeatures" : true
       },
