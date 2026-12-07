@@ -192,15 +192,15 @@ repository-level license checksum.
 - `crypto-common 0.1.7` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/traits
 - `crypto-common 0.2.2` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/traits
 - `ctutils 0.4.8` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/utils
-- `curve25519-dalek 4.1.3` — `BSD-3-Clause` — https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek
+- `curve25519-dalek 5.1.0` — `BSD-3-Clause` — https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek
 - `dashmap 6.2.1` — `MIT` — https://github.com/xacrimon/dashmap
 - `digest 0.10.7` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/traits
 - `digest 0.11.3` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/traits
 - `dirs 6.0.0` — `MIT OR Apache-2.0` — https://github.com/soc/dirs-rs
 - `dirs-sys 0.5.0` — `MIT OR Apache-2.0` — https://github.com/dirs-dev/dirs-sys-rs
 - `ecb 0.1.2` — `MIT` — https://github.com/magic-akari/ecb
-- `ed25519 2.2.3` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/signatures/tree/master/ed25519
-- `ed25519-dalek 2.2.0` — `BSD-3-Clause` — https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek
+- `ed25519 3.0.0` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/signatures
+- `ed25519-dalek 3.0.0` — `BSD-3-Clause` — https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek
 - `either 1.18.0` — `MIT OR Apache-2.0` — https://github.com/rayon-rs/either
 - `errno 0.3.14` — `MIT OR Apache-2.0` — https://github.com/lambda-fairy/rust-errno
 - `fallible-iterator 0.3.0` — `MIT OR Apache-2.0` — https://github.com/sfackler/rust-fallible-iterator
@@ -274,12 +274,12 @@ repository-level license checksum.
 - `serde 1.0.229` — `MIT OR Apache-2.0` — https://github.com/serde-rs/serde
 - `serde_core 1.0.229` — `MIT OR Apache-2.0` — https://github.com/serde-rs/serde
 - `serde_derive 1.0.229` — `MIT OR Apache-2.0` — https://github.com/serde-rs/serde
-- `serde_json 1.0.154` — `MIT OR Apache-2.0` — https://github.com/serde-rs/json
+- `serde_json 1.0.157` — `MIT OR Apache-2.0` — https://github.com/serde-rs/json
 - `serde_spanned 1.1.1` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
 - `sha2 0.10.9` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/hashes
 - `sha2 0.11.1` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/hashes
 - `signal-hook-registry 1.4.8` — `MIT OR Apache-2.0` — https://github.com/vorner/signal-hook
-- `signature 2.2.0` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/traits/tree/master/signature
+- `signature 3.0.0` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/traits
 - `silk-rs 0.2.0` — `MIT` — https://github.com/lz1998/silk-rs
 - `simd-adler32 0.3.10` — `MIT` — https://github.com/mcountryman/simd-adler32
 - `siphasher 1.0.3` — `MIT OR Apache-2.0` — https://github.com/jedisct1/rust-siphash
@@ -992,7 +992,47 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Used by:
 
-- `ed25519-dalek 2.2.0`
+- `curve25519-dalek 5.1.0`
+
+```text
+Copyright (c) 2016-2021 isis agora lovecruft. All rights reserved.
+Copyright (c) 2016-2021 Henry de Valence. All rights reserved.
+Copyright (c) 2025-2026 The Beneficial AI Foundation. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+1. Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the
+documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+```
+
+### BSD 3-Clause &quot;New&quot; or &quot;Revised&quot; License
+
+Used by:
+
+- `ed25519-dalek 3.0.0`
 
 ```text
 Copyright (c) 2017-2019 isis agora lovecruft. All rights reserved.
@@ -1023,27 +1063,6 @@ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
 LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. 
-
-```
-
-### BSD 3-Clause &quot;New&quot; or &quot;Revised&quot; License
-
-Used by:
-
-- `curve25519-dalek 4.1.3`
-
-```text
-Copyright (c) <year> <owner>. 
-
-Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
-
-1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
-
-2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
-
-3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
@@ -3348,42 +3367,6 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `ed25519 2.2.3`
-- `signature 2.2.0`
-
-```text
-Copyright (c) 2018-2023 RustCrypto Developers
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-```
-
-### MIT License
-
-Used by:
-
 - `aes 0.9.2`
 
 ```text
@@ -3461,6 +3444,42 @@ Used by:
 
 ```text
 Copyright (c) 2018-2025 The RustCrypto Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+```
+
+### MIT License
+
+Used by:
+
+- `ed25519 3.0.0`
+- `signature 3.0.0`
+
+```text
+Copyright (c) 2018-2026 RustCrypto Developers
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -4779,7 +4798,7 @@ Used by:
 - `serde 1.0.229`
 - `serde_core 1.0.229`
 - `serde_derive 1.0.229`
-- `serde_json 1.0.154`
+- `serde_json 1.0.157`
 - `syn 2.0.119`
 - `syn 3.0.4`
 - `thiserror-impl 1.0.69`
