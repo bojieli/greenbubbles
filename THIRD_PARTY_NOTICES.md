@@ -308,7 +308,7 @@ repository-level license checksum.
 - `ureq 3.5.2` — `MIT OR Apache-2.0` — https://github.com/algesten/ureq
 - `ureq-proto 0.7.1` — `MIT OR Apache-2.0` — https://github.com/algesten/ureq-proto
 - `utf8-zero 0.8.1` — `MIT OR Apache-2.0` — https://github.com/algesten/utf8-zero
-- `walkdir 2.5.0` — `Unlicense OR MIT` — https://github.com/BurntSushi/walkdir
+- `walkdir 2.5.1` — `Unlicense OR MIT` — https://github.com/BurntSushi/walkdir
 - `webpki-roots 1.0.12` — `CDLA-Permissive-2.0` — https://github.com/rustls/webpki-roots
 - `winnow 1.0.4` — `MIT` — https://github.com/winnow-rs/winnow
 - `wx-context 0.7.4` — `MIT`
@@ -4978,7 +4978,7 @@ Used by:
 
 - `aho-corasick 1.1.5`
 - `memchr 2.8.3`
-- `walkdir 2.5.0`
+- `walkdir 2.5.1`
 
 ```text
 The MIT License (MIT)

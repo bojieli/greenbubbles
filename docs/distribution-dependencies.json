@@ -313,7 +313,7 @@
         "name" : "walkdir",
         "optional" : false,
         "requirement" : "^2",
-        "resolvedVersion" : "2.5.0",
+        "resolvedVersion" : "2.5.1",
         "source" : "registry+https://github.com/rust-lang/crates.io-index",
         "usesDefaultFeatures" : true
       },
