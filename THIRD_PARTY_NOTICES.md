@@ -275,7 +275,7 @@ repository-level license checksum.
 - `serde_core 1.0.229` — `MIT OR Apache-2.0` — https://github.com/serde-rs/serde
 - `serde_derive 1.0.229` — `MIT OR Apache-2.0` — https://github.com/serde-rs/serde
 - `serde_json 1.0.157` — `MIT OR Apache-2.0` — https://github.com/serde-rs/json
-- `serde_spanned 1.1.1` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
+- `serde_spanned 1.1.3` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
 - `sha2 0.10.9` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/hashes
 - `sha2 0.11.1` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/hashes
 - `signal-hook-registry 1.4.8` — `MIT OR Apache-2.0` — https://github.com/vorner/signal-hook
@@ -296,10 +296,10 @@ repository-level license checksum.
 - `tinyvec_macros 0.1.1` — `MIT OR Apache-2.0 OR Zlib` — https://github.com/Soveu/tinyvec_macros
 - `tokio 1.53.1` — `MIT` — https://github.com/tokio-rs/tokio
 - `tokio-macros 2.7.2` — `MIT` — https://github.com/tokio-rs/tokio
-- `toml 1.1.4+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
-- `toml_datetime 1.1.1+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
-- `toml_parser 1.1.3+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
-- `toml_writer 1.1.2+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
+- `toml 1.2.3+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
+- `toml_datetime 1.1.3+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
+- `toml_parser 1.1.7+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
+- `toml_writer 1.2.0+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
 - `typenum 1.20.1` — `MIT OR Apache-2.0` — https://github.com/paholg/typenum
 - `unicode-ident 1.0.24` — `(MIT OR Apache-2.0) AND Unicode-3.0` — https://github.com/dtolnay/unicode-ident
 - `unicode-normalization 0.1.25` — `MIT OR Apache-2.0` — https://github.com/unicode-rs/unicode-normalization
@@ -4220,11 +4220,11 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `serde_spanned 1.1.1`
-- `toml 1.1.4+spec-1.1.0`
-- `toml_datetime 1.1.1+spec-1.1.0`
-- `toml_parser 1.1.3+spec-1.1.0`
-- `toml_writer 1.1.2+spec-1.1.0`
+- `serde_spanned 1.1.3`
+- `toml 1.2.3+spec-1.1.0`
+- `toml_datetime 1.1.3+spec-1.1.0`
+- `toml_parser 1.1.7+spec-1.1.0`
+- `toml_writer 1.2.0+spec-1.1.0`
 
 ```text
 Copyright (c) Individual contributors
